@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://martin00550.github.io/muse-invite-code/sitemap.xml
