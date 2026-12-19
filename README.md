@@ -1,4 +1,4 @@
-# Muse Invite Code JPCZ6G — Get 1 Billion Free Tokens (26 uses left)
+# Muse Invite Code JPCZ6G — Get 1 Billion Free Tokens (22 uses left)
 
 ## English — Muse invite code JPCZ6G
 
@@ -8,7 +8,7 @@ Looking for a working **Muse invite code**? Use this one:
 JPCZ6G
 ```
 
-- **26 of 30 uses were left as of 14 December 2026.** Uses are first come, first served, so redeem it soon.
+- **22 of 30 uses were left as of 19 December 2026 (8 of 30 redeemed).** Uses are first come, first served, so redeem it soon.
 - Join Muse at [muse.ai/join](https://muse.ai/join).
 - **Redeem the code within 48 hours of joining** — after that window it may no longer be accepted.
   - In the app: **Settings > Redeem token**, then enter `JPCZ6G`.
@@ -29,7 +29,7 @@ JPCZ6G
 JPCZ6G
 ```
 
-- **2026년 12월 14일 기준, 전체 30회 중 26회가 남아 있습니다.** 선착순이므로 서둘러 등록하세요.
+- **2026년 12월 19일 기준, 전체 30회 중 8회가 사용되어 22회가 남아 있습니다.** 선착순이므로 서둘러 등록하세요.
 - [muse.ai/join](https://muse.ai/join) 에서 Muse에 가입하세요.
 - **가입 후 48시간 이내에 코드를 등록**해야 합니다. 이 기간이 지나면 등록이 되지 않을 수 있습니다.
   - 앱: **Settings > Redeem token** 에서 `JPCZ6G` 를 입력하세요.
@@ -50,7 +50,7 @@ JPCZ6G
 JPCZ6G
 ```
 
-- 截至 2026 年 12 月 14 日，30 次使用機會中還剩 26 次。先到先得，請盡快兌換。
+- 截至 2026 年 12 月 19 日，30 次使用機會中已兌換 8 次，還剩 22 次。先到先得，請盡快兌換。
 - 前往 [muse.ai/join](https://muse.ai/join) 加入 Muse。
 - **請在加入後 48 小時內兌換代碼**，超過期限可能無法再兌換。
   - 在應用程式中：**Settings > Redeem token**，然後輸入 `JPCZ6G`。
