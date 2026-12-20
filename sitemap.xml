@@ -1,14 +1,41 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://martin00550.github.io/muse-invite-code/</loc>
     <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://martin00550.github.io/muse-invite-code/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://martin00550.github.io/muse-invite-code/ko/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://martin00550.github.io/muse-invite-code/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://martin00550.github.io/muse-invite-code/"/>
+    <image:image>
+      <image:loc>https://martin00550.github.io/muse-invite-code/og-image.png</image:loc>
+      <image:title>Muse invite code JPCZ6G — 1 billion tokens each</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://martin00550.github.io/muse-invite-code/ko/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://martin00550.github.io/muse-invite-code/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://martin00550.github.io/muse-invite-code/ko/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://martin00550.github.io/muse-invite-code/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://martin00550.github.io/muse-invite-code/"/>
+    <image:image>
+      <image:loc>https://martin00550.github.io/muse-invite-code/og-image.png</image:loc>
+      <image:title>Muse 초대코드 JPCZ6G — 각 10억 토큰</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://martin00550.github.io/muse-invite-code/zh-hant/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://martin00550.github.io/muse-invite-code/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://martin00550.github.io/muse-invite-code/ko/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://martin00550.github.io/muse-invite-code/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://martin00550.github.io/muse-invite-code/"/>
+    <image:image>
+      <image:loc>https://martin00550.github.io/muse-invite-code/og-image.png</image:loc>
+      <image:title>Muse 邀請碼 JPCZ6G — 各得 10 億代幣</image:title>
+    </image:image>
   </url>
 </urlset>
-
-
-
-
-
-
-
