@@ -1,0 +1,30 @@
+name: Build Open Graph PNG
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Convert SVG to 1200x630 PNG
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y librsvg2-bin
+          rsvg-convert -w 1200 -h 630 og-image.svg -o og-image.png
+          ls -l og-image.png
+      - name: Commit PNG if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add og-image.png
+          if git diff --cached --quiet; then
+            echo "No change"
+          else
+            git commit -m "Add PNG Open Graph image (1200x630)"
+            git push
+          fi
