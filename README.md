@@ -2,7 +2,7 @@
 
 ![Muse invite code JPCZ6G — 1 billion tokens each](https://martin00550.github.io/muse-invite-code/og-image.png)
 
-Unofficial personal page sharing my Muse referral code **JPCZ6G**: redeem it in Settings within 48 hours of signing up and we each get 1 billion tokens. 11 invites left as of 25 December 2026.
+Unofficial personal page sharing my Muse referral code **JPCZ6G**: redeem it in Settings within 48 hours of signing up and we each get 1 billion tokens. 10 invites left as of 25 December 2026.
 
 ## Pages
 
